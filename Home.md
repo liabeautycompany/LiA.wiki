@@ -1,9 +1,17 @@
 # [LiA Flow](https://liavietnam.vn)
-* Khách hàng chọn dịch vụ
-* Khách hàng nhắn tin & Đặt lịch.
+* APP C Khách hàng chọn dịch vụ
+* APP C Khách hàng nhắn tin & Đặt lịch.
+
+***
+
 
 * APP B nhận yêu cầu-> Xác nhận.
-* FE vận hành.
+
+***
+
+FE vận hành.
+* Tạo content
+* Phân quyền.
 
 ## [APP C](https://github.com/liabeautycompany/lia/wiki/APP-C-Doccument)
 Ứng dụng dùng cho khách hàng của LiA
