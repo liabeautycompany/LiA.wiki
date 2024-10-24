@@ -3,8 +3,7 @@ Welcome to App C Document
 > Trang home hiển thị tổng quan về dịch vụ cũng như sản phẩm của LiA
 Khi khách hàng muốn xem thì click vào chuyên mục đó.
 
-Thông tin dịch vụ
-Hiển thị sơ lược về dịch vụ như:
+Thông tin dịch vụ hiển thị sơ lược như:
 - Tên dịch vụ
 - Hình đại diện
 - Số người bình chọn
