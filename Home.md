@@ -14,7 +14,7 @@ In the "Edit message" field, type a commit message describing the new file you�
 
 To commit your changes to the wiki, click Save Page.
 
-## APP C
+## [APP C](https://github.com/liabeautycompany/lia/wiki/APP-C-Doccument)
 Ứng dụng dùng cho khách hàng của LiA
 * Khách hàng có thể đặt hẹn
 * Khách hàng có thể tạo đơn hàng
