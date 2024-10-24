@@ -11,7 +11,7 @@ Thông tin dịch vụ hiển thị sơ lược như:
 - Số người sử dụng
 - Giá trước và sau
 
-> Chọn vô chi tiết
+ Chọn vô chi tiết :tada:
 
 Sản phẩm
 ### Dịch vụ
