@@ -20,7 +20,7 @@ To commit your changes to the wiki, click Save Page.
 * Khách hàng có thể tạo đơn hàng
 * Khách hàng theo dõi tiến trình trị liệu.
 
-## APP B
+## [APP B](https://github.com/liabeautycompany/lia/wiki/APP-B-Document)
 Ứng dụng dành cho nhân viên LiA theo dõi tiến trình cũng như tư vấn giữa chuyên gia và khách hàng.
 ## FE
 Là CMS quản lý content cho APP C & APP B
