@@ -1,1 +1,0 @@
-Mô tả luồng dữ liệu giữa FE & APP C & APP B
