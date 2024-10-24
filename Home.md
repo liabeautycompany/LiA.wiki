@@ -13,3 +13,10 @@ Use the text editor to add your page's content.
 In the "Edit message" field, type a commit message describing the new file you’re adding.
 
 To commit your changes to the wiki, click Save Page.
+
+## APP C
+Ứng dụng dùng cho khách hàng của LiA
+## APP B
+Ứng dụng dành cho nhân viên LiA theo dõi tiến trình cũng như tư vấn giữa chuyên gia và khách hàng.
+## FE
+Là CMS quản lý content cho APP C & APP B
